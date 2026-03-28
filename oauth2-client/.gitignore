@@ -1,0 +1,70 @@
+# ============================================
+# Issam : OAuth2 Client - Fichiers ignorés
+# Auteur : Issam ABOUSSAKKINE
+# Date : 28 Mars 2026
+# ============================================
+
+# ============================================
+# Issam : Fichiers Maven
+# ============================================
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ============================================
+# Issam : Fichiers STS (Eclipse)
+# ============================================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ============================================
+# Issam : Fichiers IntelliJ IDEA
+# ============================================
+.idea
+*.iws
+*.iml
+*.ipr
+
+# ============================================
+# Issam : Fichiers NetBeans
+# ============================================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ============================================
+# Issam : Fichiers VS Code
+# ============================================
+.vscode/
+
+# ============================================
+# Issam : Fichiers Mac OS
+# ============================================
+.DS_Store
+
+# ============================================
+# Issam : Fichiers de log
+# ============================================
+*.log
+logs/
+
+# ============================================
+# Issam : Fichiers de configuration sensibles
+# ============================================
+application-secret.yml
+application-secret.properties
+*.key
+*.p12
+*.jks

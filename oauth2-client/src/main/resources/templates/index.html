@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- Issam : Page d'accueil OAuth2 -->
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - Issam OAuth2</title>
+
+    <!-- Issam : Styles CSS personnalisés -->
+    <style>
+        /* Issam : Style du corps de la page */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        /* Issam : Conteneur principal */
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        /* Issam : Titre principal */
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        /* Issam : Auteur */
+        .author {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        /* Issam : Bouton Google */
+        .btn-google {
+            background: #4285f4;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        /* Issam : Effet au survol du bouton */
+        .btn-google:hover {
+            background: #3367d6;
+        }
+        /* Issam : Pied de page */
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- Issam : Titre de la page -->
+    <h1>OAuth2 Google</h1>
+    <!-- Issam : Nom de l'auteur -->
+    <div class="author">Issam ABOUSSAKKINE</div>
+
+    <!-- Issam : Description -->
+    <p>Authentification sécurisée avec votre compte Google</p>
+
+    <!-- Issam : Lien vers l'authentification Google -->
+    <a href="/oauth2/authorization/google" class="btn-google">
+        Se connecter avec Google
+    </a>
+
+    <!-- Issam : Pied de page avec mention du TP -->
+    <div class="footer">
+        TP OAuth2 Client - Spring Security
+    </div>
+</div>
+</body>
+</html>

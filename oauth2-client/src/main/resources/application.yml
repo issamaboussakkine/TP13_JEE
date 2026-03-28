@@ -1,0 +1,56 @@
+# ============================================
+# Issam : OAuth2 Client Configuration
+# Auteur : Issam ABOUSSAKKINE
+# Date : 28 Mars 2026
+# ============================================
+
+# ============================================
+# Configuration du serveur
+# ============================================
+server:
+  port: 9093
+
+# ============================================
+# Configuration Spring
+# ============================================
+spring:
+  application:
+    name: oauth2-client-issam
+
+  thymeleaf:
+    cache: false
+
+  config:
+    import: optional:file:./src/main/resources/application-secret.yml
+
+  security:
+    oauth2:
+      client:
+        registration:
+          # ============================================
+          # Issam : Configuration Google OAuth2
+          # ============================================
+          google:
+            scope:
+              - openid
+              - profile
+              - email
+            redirect-uri: http://localhost:9093/login/oauth2/code/google
+
+          # ============================================
+          # Issam : Configuration Keycloak OAuth2
+          # ============================================
+          keycloak:
+            client-id: spring-oauth-client
+            client-secret: HzNGIN9YNHTUEigMi6Iqj7feWEmGZpBl
+            scope:
+              - openid
+              - profile
+              - email
+            redirect-uri: http://localhost:9093/login/oauth2/code/keycloak
+
+        provider:
+          google:
+            issuer-uri: https://accounts.google.com
+          keycloak:
+            issuer-uri: http://localhost:9094/realms/ens-realm
